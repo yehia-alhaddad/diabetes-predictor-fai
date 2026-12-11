@@ -1,0 +1,16 @@
+FAI Project – Source Links
+
+Dataset Source:
+https://www.kaggle.com/datasets/priyamchoksi/100000-diabetes-clinical-dataset
+
+Libraries and Tools Used:
+- pandas
+- numpy
+- matplotlib
+- scikit-learn
+- joblib
+
+IDE: Jupyter Notebook in VSCode
+
+Other References:
+- Scikit-learn official documentation: https://scikit-learn.org/stable/
