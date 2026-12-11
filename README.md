@@ -1,9 +1,9 @@
-# Diabetes Predictor (Further Artificial Intelligence)
+# Diabetes Risk Predictor
 
-Healthcare predictive modeling coursework for the Further Artificial Intelligence (FAI) module (Group 16).
+A healthcare predictive modeling project exploring feature selection, dimensionality reduction (PCA), and classification for diabetes risk assessment.
 
-## Contents
-- Group 16 Part 1 and Part 2 deliverables and Jupyter/Python lab materials.
+## Tech Stack
+- Python, Jupyter Notebook, Scikit-learn, Pandas
 
-## Credits
-Developed as a group project (Group 16) for the Further Artificial Intelligence module.
+## Team
+Developed collaboratively by Group 16.
