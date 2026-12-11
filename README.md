@@ -1,10 +1,9 @@
-# Comprehensive Diabetes Predictor
+# Diabetes Predictor (Further Artificial Intelligence)
 
-A healthcare predictive classification model designed to evaluate and predict diabetes outcomes.
+Healthcare predictive modeling coursework for the Further Artificial Intelligence (FAI) module (Group 16).
 
-## Features
-* Deep Feature Selection frameworks to isolate influential medical parameters.
-* Principal Component Analysis (PCA) to scale down data dimensionality effectively.
-* Robust cross-validation and accuracy assessment of supervised machine learning algorithms.
+## Contents
+- Group 16 Part 1 and Part 2 deliverables and Jupyter/Python lab materials.
 
-*Academic Project - Year 3*
+## Credits
+Developed as a group project (Group 16) for the Further Artificial Intelligence module.
