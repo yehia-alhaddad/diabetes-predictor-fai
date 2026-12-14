@@ -1,12 +1,21 @@
 # Clinical Diabetes Risk Prediction Pipeline
 
-End-to-end machine learning classification pipeline trained on a 100,000-record clinical dataset to predict diabetes risk, comparing multiple supervised classifiers with ROC-AUC and metric benchmarking.
+A supervised machine learning classification system trained on a 100,000-record clinical dataset to predict diabetes risk, featuring modular preprocessing pipelines, multi-model benchmarking, ROC-AUC diagnostics, and serialized model inference.
 
-## Pipeline Architecture (`notebooks/diabetes_prediction.ipynb`)
-1. **Preprocessing & Feature Engineering:** `ColumnTransformer` combining `SimpleImputer`, `StandardScaler` for numerical features, and `OneHotEncoder` for categorical features inside a unified Scikit-learn `Pipeline`.
-2. **Model Training & Comparison:** Logistic Regression, Decision Tree Classifier, and Random Forest Classifier.
-3. **Evaluation & Diagnostics:** Accuracy, Precision, Recall, F1-Score, Confusion Matrix, Classification Report, and comparative ROC-AUC curves (`RocCurveDisplay`).
-4. **Model Persistence:** Best-performing model serialized via `joblib` for inference reuse.
+## Technical Architecture (`notebooks/diabetes_prediction.ipynb`)
+1. **Unified Preprocessing Pipeline:**
+   - Uses `ColumnTransformer` and Scikit-learn `Pipeline` to prevent data leakage across train/test splits.
+   - Numerical features: `SimpleImputer` + `StandardScaler`.
+   - Categorical features: `SimpleImputer` + `OneHotEncoder`.
+2. **Model Benchmarking:**
+   - **Logistic Regression** (linear baseline)
+   - **Decision Tree Classifier** (interpretable non-linear baseline)
+   - **Random Forest Classifier** (ensemble bagging)
+3. **Evaluation & Diagnostics:**
+   - Compares Accuracy, Precision, Recall, F1-Score, and ROC-AUC across all classifiers.
+   - Generates confusion matrices, full classification reports, comparative `RocCurveDisplay` plots, and metric comparison bar charts.
+4. **Model Serialization:**
+   - Exports the top-performing pipeline using `joblib` for downstream inference.
 
 ## Repository Structure
 ``text
@@ -22,6 +31,3 @@ End-to-end machine learning classification pipeline trained on a 100,000-record 
 
 ## Tech Stack
 - Python 3, Scikit-learn, Pandas, NumPy, Matplotlib, Joblib, Jupyter Notebook
-
-## Team
-Developed collaboratively by Group 16.
